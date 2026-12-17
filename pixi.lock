@@ -425,11 +425,11 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/textual-plotext-1.0.1-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-0.2.23-pyhd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.23-pyhd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.23-pyhd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-formats-0.2.23-pyhd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-server-0.2.23-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-0.2.24-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.24-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.24-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-formats-0.2.24-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tiled-server-0.2.24-pyhd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/toml-0.10.2-pyhcf101f3_3.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -5175,7 +5175,7 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   purls:
-  - pkg:pypi/cyclopts?source=compressed-mapping
+  - pkg:pypi/cyclopts?source=hash-mapping
   run_exports: {}
   size: 245339
   timestamp: 1796982069072
@@ -5237,7 +5237,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/dateparser?source=compressed-mapping
+  - pkg:pypi/dateparser?source=hash-mapping
   run_exports: {}
   size: 250944
   timestamp: 1795013250330
@@ -7136,23 +7136,23 @@ packages:
   run_exports: {}
   size: 238143
   timestamp: 1795777469479
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-0.2.23-pyhd8ed1ab_0.conda
-  sha256: 603128b1315d8e422d38cfa969607044fac21f0a1334b53c904c48672e08834e
-  md5: 112897a5691089aa7adae598b557ef84
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-0.2.24-pyhd8ed1ab_1.conda
+  sha256: 8606562e9553a648c02994dc919bb38970c3db61310131b6fce6fd0a9f475473
+  md5: 1c08c87c59c2ad84a71072f2f618d07f
   depends:
   - python >=3.11
-  - tiled-client 0.2.23 pyhd8ed1ab_0
-  - tiled-formats 0.2.23 pyhd8ed1ab_0
-  - tiled-server 0.2.23 pyhd8ed1ab_0
+  - tiled-client 0.2.24 pyhd8ed1ab_1
+  - tiled-formats 0.2.24 pyhd8ed1ab_1
+  - tiled-server 0.2.24 pyhd8ed1ab_1
   license: BSD-3-Clause
   license_family: BSD
   purls: []
   run_exports: {}
-  size: 9105
-  timestamp: 1795608986419
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.23-pyhd8ed1ab_0.conda
-  sha256: 8dcbfb3efd31a7064f4f91d884022f1d65ef63c089a5e6af34e3629a117cfe9a
-  md5: 3f5ac5cb7cca4718ca0ce9be207f26c2
+  size: 9006
+  timestamp: 1797363014179
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-base-0.2.24-pyhd8ed1ab_1.conda
+  sha256: 2aab0da9817b1023e760eadc261eb371e3ddcb6c213f5c17f5eb9afa859bc422
+  md5: a4c484d6bbfdac1d532b1f78e67a2c26
   depends:
   - appdirs
   - awkward
@@ -7163,10 +7163,10 @@ packages:
   - jsonpatch
   - jsonschema
   - lz4
+  - meteorjson
   - msgpack-python >=1.0.0
   - ndindex
   - numpy
-  - orjson
   - pandas
   - pyarrow
   - pydantic-settings >=2,<2.12.0
@@ -7184,11 +7184,11 @@ packages:
   purls:
   - pkg:pypi/tiled?source=hash-mapping
   run_exports: {}
-  size: 1600982
-  timestamp: 1795608978068
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.23-pyhd8ed1ab_0.conda
-  sha256: b4158abc97ade26e588ffd348ed0ddae649303b0d7beb52970c5f28d22ba5fb2
-  md5: 7c4cc381e0c5baaa53960f9444494d60
+  size: 1602358
+  timestamp: 1797363002114
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-client-0.2.24-pyhd8ed1ab_1.conda
+  sha256: b08a0efce30304417f22a796e77078284fb7e9ef1a521e94b240a0c210276597
+  md5: d88f20fd0af34ef2dd86c5bda7ae60df
   depends:
   - entrypoints
   - platformdirs
@@ -7196,17 +7196,17 @@ packages:
   - python >=3.11
   - rich
   - stamina
-  - tiled-base 0.2.23 pyhd8ed1ab_0
+  - tiled-base 0.2.24 pyhd8ed1ab_1
   - websockets
   license: BSD-3-Clause
   license_family: BSD
   purls: []
   run_exports: {}
-  size: 8609
-  timestamp: 1795608981371
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-formats-0.2.23-pyhd8ed1ab_0.conda
-  sha256: 0111561585e918ff4861b79b926eb916b45e9ce806401341a32d3655b594e9ee
-  md5: 84c196006063a18ecfb467fb019ff65c
+  size: 8588
+  timestamp: 1797363006601
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-formats-0.2.24-pyhd8ed1ab_1.conda
+  sha256: 0b4f1e9971c3b24f35939c631dc9795a63cf0da69b71812fba7be6cd6feaed6e
+  md5: 5c144aeddabe454fdfd20034dbab273c
   depends:
   - h5netcdf
   - h5py
@@ -7215,16 +7215,16 @@ packages:
   - pillow
   - python >=3.11
   - tifffile
-  - tiled-base 0.2.23 pyhd8ed1ab_0
+  - tiled-base 0.2.24 pyhd8ed1ab_1
   license: BSD-3-Clause
   license_family: BSD
   purls: []
   run_exports: {}
-  size: 8440
-  timestamp: 1795608983050
-- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-server-0.2.23-pyhd8ed1ab_0.conda
-  sha256: c5d68005521e13b4163a155b177960f843de885137b17d9dbbfd7d2ca557cdfc
-  md5: 027758ed0b447ea0cd301aab72004dde
+  size: 8461
+  timestamp: 1797363009160
+- conda: https://conda.anaconda.org/conda-forge/noarch/tiled-server-0.2.24-pyhd8ed1ab_1.conda
+  sha256: 79beb7e9b1fe5f860b37b41af06f960b70dacdc8a332507581f6dc509b82e4c0
+  md5: 5ba5563afb8ec936f3114bae39584b6d
   depends:
   - adbc-driver-manager
   - adbc-driver-postgresql
@@ -7256,7 +7256,7 @@ packages:
   - stamina
   - starlette >=0.48.0
   - strawberry-graphql >=0.315.3
-  - tiled-base 0.2.23 pyhd8ed1ab_0
+  - tiled-base 0.2.24 pyhd8ed1ab_1
   - toolz
   - uvicorn
   - watchfiles
@@ -7265,8 +7265,8 @@ packages:
   license_family: BSD
   purls: []
   run_exports: {}
-  size: 8939
-  timestamp: 1795608984744
+  size: 8898
+  timestamp: 1797363011637
 - conda: https://conda.anaconda.org/conda-forge/noarch/toml-0.10.2-pyhcf101f3_3.conda
   sha256: fd30e43699cb22ab32ff3134d3acf12d6010b5bbaa63293c37076b50009b91f8
   md5: d0fc809fa4c4d85e959ce4ab6e1de800
